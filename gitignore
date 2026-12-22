@@ -1,0 +1,7 @@
+__ pycache__/
+* .pyc
+.venv/
+mlops_env/
+*joblib
+.env
+.ipynb_checkpoints/
